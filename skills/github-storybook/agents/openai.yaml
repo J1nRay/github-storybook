@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitHub 互动项目手册"
+  short_description: "把项目 README 做成主题互动入口，联动 Pages 网站和社交预览图"
+  default_prompt: "用 $github-storybook 为当前项目制作主题互动 README 和配套网站，保留原文，先在本地演示。"
