@@ -2,6 +2,8 @@
 
 一个给 Codex 使用的技能。把项目最有代表性的操作做成 README 里的互动入口，让读者带着刚才的选择进入配套网站。比如在 README 里选了 B05，打开网站就能领到 B05 的电影票。
 
+<a name="examples"></a>
+
 ## 看看实际效果
 
 从仓库 README 开始体验，或直接打开网站。
@@ -14,7 +16,7 @@
 
 ## 安装
 
-在 Codex 中发送以下指令。私有仓库需要先取得读取权限。
+在 Codex 中发送以下指令。
 
 ```text
 用 $skill-installer 安装 https://github.com/J1nRay/github-storybook/tree/main/skills/github-storybook
@@ -38,4 +40,4 @@
 
 发布需要对应仓库权限。安装技能本身不会部署网站。随附的 [Actions 模板](skills/github-storybook/assets/website.yml.tmpl) 适用于独立 npm 站点，使用前须替换仓库名、分支并核对构建路径。
 
-[技能说明](skills/github-storybook/SKILL.md) · [交互与验收](skills/github-storybook/references/interaction.md) · [发布指南](skills/github-storybook/references/github.md)
+[技能说明](skills/github-storybook/SKILL.md) · [交互与验收](skills/github-storybook/references/interaction.md) · [发布指南](skills/github-storybook/references/github.md) · [MIT License](LICENSE)
